@@ -1,0 +1,14 @@
+# Core Python libraries
+python-dotenv>=1.0.1
+requests>=2.32.0
+
+# Microsoft Autogen Framework (main dependency)
+pyautogen>=0.3.0
+
+# Optional (for testing and logging)
+pandas>=2.2.2
+tqdm>=4.66.4
+colorama>=0.4.6
+
+# LLM interface (Azure OpenAI or OpenAI)
+openai>=1.37.0

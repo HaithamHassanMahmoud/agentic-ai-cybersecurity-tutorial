@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Agentic AI and Multi-Agent Systems for Cybersecurity"
+authors:
+- family-names: Mahmoud
+given-names: Haitham Hassan
+affiliation: Fujitsu Research of Europe
+- family-names: Murillo
+given-names: Andres
+- family-names: Ismail
+given-names: Tawfik
+- family-names: Idrissi
+given-names: Moad
+- family-names: Gaber
+given-names: Mohamed Medhat
+version: 1.0.0
+date-released: 2025-10-21
+url: "https://github.com/youruser/agentic-ai-cybersecurity-tutorial"
+message: "If you use this work, please cite the associated book chapter." titled 
+"From Theory to Practice: A Tutorial Approach to Agentic AI and Multi-Agent System in Cybersecurity" (full link will be published soon)

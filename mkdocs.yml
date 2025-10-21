@@ -1,0 +1,34 @@
+site_name: Agentic AI for Cybersecurity
+site_description: "Tutorial and Code from the Book Chapter — Agentic AI and LLMs for Next-Generation Cybersecurity"
+site_author: "Haitham Hassan Mahmoud et al."
+repo_url: https://github.com/HaithamHassanMahmoud/agentic-ai-cybersecurity-tutorial
+repo_name: GitHub
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Book Chapter (PDF): Book_Chapter__Agentic_AI_and_Large_Language_Models_for_Next_Generation_Cybersecurity__Foundations__Applications__and_Future_Directions.pdf
+  - Code:
+      - Lateral Movement Example: ../code/agentic_mas_lateral_movement.py
+      - Requirements: ../code/requirements.txt
+  - Citation: ../CITATION.cff
+  - License: ../LICENSE
+
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - codehilite
+  - admonition
+  - attr_list
+
+#plugins:
+#  - search
